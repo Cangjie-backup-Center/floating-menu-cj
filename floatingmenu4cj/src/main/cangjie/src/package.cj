@@ -1,7 +1,7 @@
 /**
  * Created on 2024/12/9
  */
-package ohos_app_cangjie_floatingmenu4cj
+package floatingmenu4cj
 
 internal import ohos.base.*
 internal import ohos.component.*

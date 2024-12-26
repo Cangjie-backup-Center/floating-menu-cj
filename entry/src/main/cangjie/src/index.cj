@@ -15,7 +15,7 @@ import ohos.state_macro_manage.Entry
 import ohos.state_macro_manage.Component
 import ohos.state_macro_manage.State
 import ohos.state_macro_manage.r
-import ohos_app_cangjie_floatingmenu4cj.*
+import floatingmenu4cj.*
 import ohos.base.LengthProp
 import ohos.state_manage.*
 import ohos.state_macro_manage.*
@@ -61,7 +61,7 @@ class EntryView {
             .backgroundColor(0xDCDCDC)
             .padding(top: 5.px)
 
-            AutofitTextView(
+            FloatingMenuView(
                 onMenuClick: { item: MenuInfo => message = "1111111111111"},
                 menuInfo: [m1, m2],
                 mainBackground: 0xdb4437,

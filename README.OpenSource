@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "FloatingMenu",
+        "License": "Apache License",
+        "License File": " LICENSE ",
+        "Version Number": "1.0.0",
+        "Owner": "leinardi",
+        "Upstream URL": "https://github.com/leinardi/FloatingActionButtonSpeedDial",
+        "Description": "A Floating Menu implementation for OpenHarmony"
+        }
+]

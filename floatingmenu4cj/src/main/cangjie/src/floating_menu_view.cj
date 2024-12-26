@@ -1,7 +1,7 @@
 /**
  * Created on 2024/12/9
  */
-package ohos_app_cangjie_floatingmenu4cj
+package floatingmenu4cj
 
 import ohos.state_manage.*
 import ohos.state_macro_manage.*
@@ -9,7 +9,7 @@ import ohos.base.LengthProp
 import ohos.animator.*
 
 @Component
-public class AutofitTextView {
+public class FloatingMenuView {
     @State var onMenuClick: (MenuInfo) -> Unit = { item : MenuInfo => AppLog.info("") };
     @State var menuInfo: Array<MenuInfo> = []
     @State var titleSize: Float64 = 16.px.value
