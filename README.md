@@ -18,7 +18,7 @@ FloatingMenu4cj 一个OpenHarmony悬浮菜单组件 [FloatingActionButtonSpeedDi
 - 高度可定制（标签、图标、水波纹、悬浮操作按钮和标签背景颜色等）
 - 易于使用
 - 即插即用
-- 
+
 ### 预览效果
 
 <img src="./doc/image/floatingmenu.gif" width="50%"/>
@@ -116,7 +116,7 @@ class EntryView {
     let m2 = MenuInfo(0x9C27B0,"Add Cart", @rawfile("cart.png"))
 
     func build() {
-        AutofitTextView(
+        FloatingMenuView(
             onMenuClick: { item: MenuInfo => message = "1111111111111"},
             menuInfo: [m1, m2],
             mainBackground: 0xdb4437,
@@ -157,7 +157,7 @@ class EntryView {
 
 ## 开源协议
 
-本项目基于 [Apache License 2.0](https://gitcode.com/Cangjie-TPC/floatmenu4cj/blob/develop/LICENSE) ，请自由的享受和参与开源。
+本项目基于 [Apache License 2.0](./LICENSE) ，请自由的享受和参与开源。
 
 ## 参与贡献
 
